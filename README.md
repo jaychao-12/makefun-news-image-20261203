@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![Rank](https://make.fun/badge/news-image-20261203/jaychao-12/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![Reward](https://make.fun/badge/news-image-20261203/jaychao-12/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
+
 # World News — 3 December 2026, in one image
 
 Submission program for the make.fun bounty
